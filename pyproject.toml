@@ -33,7 +33,7 @@ classifiers = [
 dependencies = [
     "certifi",
     "httpcore==1.*",
-    "anyio",
+    "anyio>=4.16.0",
     "idna",
 ]
 dynamic = [
